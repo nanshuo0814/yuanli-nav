@@ -1,15 +1,13 @@
 /**
  * 链接失效 ID 列表
- * 由 scripts/check-links.mjs 于 2026-11-16T08:58:38.550Z 生成
- * 共检测 1021 条，失效 169 条
+ * 由 scripts/check-links.mjs 于 2026-11-23T10:15:53.400Z 生成
+ * 共检测 1021 条，失效 172 条
  */
 export const brokenLinkIds: string[] = [
   "a002",
   "a003",
   "a004",
-  "a006",
   "a012",
-  "a013",
   "a026",
   "a029",
   "an013",
@@ -22,7 +20,6 @@ export const brokenLinkIds: string[] = [
   "ax036",
   "ax039",
   "ax041",
-  "d002",
   "d007",
   "d008",
   "d009",
@@ -52,6 +49,8 @@ export const brokenLinkIds: string[] = [
   "eb002",
   "eb003",
   "eb004",
+  "eb005",
+  "eb006",
   "eb009",
   "eb015",
   "eb024",
@@ -60,6 +59,7 @@ export const brokenLinkIds: string[] = [
   "eb033",
   "eb035",
   "eb037",
+  "eb040",
   "ex017",
   "ex033",
   "ex035",
@@ -82,7 +82,6 @@ export const brokenLinkIds: string[] = [
   "gm038",
   "l024",
   "l026",
-  "l028",
   "l029",
   "lt012",
   "lt017",
@@ -93,6 +92,7 @@ export const brokenLinkIds: string[] = [
   "lx012",
   "lx021",
   "lx023",
+  "lx024",
   "lx029",
   "lx031",
   "lx036",
@@ -114,11 +114,13 @@ export const brokenLinkIds: string[] = [
   "me048",
   "me050",
   "me053",
+  "mx016",
   "mx028",
   "mx031",
   "n004",
   "n009",
   "n012",
+  "n013",
   "n014",
   "n017",
   "n019",
@@ -167,6 +169,7 @@ export const brokenLinkIds: string[] = [
   "sv038",
   "sv049",
   "sv050",
+  "t019",
   "tx031",
   "tx035",
   "v012",
